@@ -1,26 +1,26 @@
 class Whop < Formula
   desc "Build and manage Whop apps from your terminal"
   homepage "https://whop.com/developers/"
-  version "1.5.0"
+  version "1.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/whopio/whop-public-cli/releases/download/v1.5.0/whop-darwin-arm64.gz"
-      sha256 "8eedb03665160a458af0acbc6f7a286b63d3ff81487bde3bf0fc4cb2095e73be"
+      url "https://github.com/whopio/whop-public-cli/releases/download/v1.6.0/whop-darwin-arm64.gz"
+      sha256 "039f0b11e3241ab6ce69193895dba13f1372ba098e132b04056ca2032231b232"
     else
-      url "https://github.com/whopio/whop-public-cli/releases/download/v1.5.0/whop-darwin-x64.gz"
-      sha256 "ef16a7911f0352fe961a5c72894fb5491fe1d50c911281b21c0d50b7eb942d1b"
+      url "https://github.com/whopio/whop-public-cli/releases/download/v1.6.0/whop-darwin-x64.gz"
+      sha256 "7a8a43eb0ca319f15f18b90efb60b76fcb284628a5426c9430824ba8413edef8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/whopio/whop-public-cli/releases/download/v1.5.0/whop-linux-arm64-glibc.gz"
-      sha256 "de0c304ab8fe19e02feabd538f58bb9c93f96d4a7baf5c51fd2782123b990166"
+      url "https://github.com/whopio/whop-public-cli/releases/download/v1.6.0/whop-linux-arm64-glibc.gz"
+      sha256 "bddb90758866f54e97e277861baf37289025bd9f71f064336fb4ee6d85ac3c56"
     else
-      url "https://github.com/whopio/whop-public-cli/releases/download/v1.5.0/whop-linux-x64-glibc-baseline.gz"
-      sha256 "2d2bb6b1ebf6ece15cbe98c6a74693dd0f4e789aba35207a4eca2d8363958dc3"
+      url "https://github.com/whopio/whop-public-cli/releases/download/v1.6.0/whop-linux-x64-glibc-baseline.gz"
+      sha256 "59cc972f3760bcd4da531fef5c041a1bcd9d973b50c3f99d69adfd3fb9048218"
     end
   end
 
